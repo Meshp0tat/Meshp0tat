@@ -1,16 +1,27 @@
-## Hi there 👋
 
-<!--
-**Meshp0tat/Meshp0tat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm Meisha! 👋
 
-Here are some ideas to get you started:
+I'm an 11th-grade student, Robotics Founder, and Software Developer based in Poway, California. I’m passionate about building autonomous systems, competitive robotics, and solving complex algorithmic challenges.
+🛠 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+    Languages: Java, C++
+    Frameworks & Tools: LibGDX, Android Studio, Git, Pedropathing, FTC SDK, VS Code
+    Focus Areas: Robotics Control Systems, Autonomous Path Planning, Game Development
+
+🤖 Current Projects
+
+    Safety Hazard 31139: Founder & Programming Lead. Architecting autonomous control systems for competitive robotics.
+    Serious Edition Game: Lead Programmer for a project developed during the Juniper Dev Game Jam.
+
+📈 Beyond the Code
+
+    Competitive Debater: Varsity Congressional & Public Forum. "Better Catch Phrase"
+    Grant Writer & Fundraiser: Successfully secured $2,250 in funding for my robotics team.
+    Lifelong Learner: AP Computer Science A (5), AP Computer Science Principles (4), and currently navigating AP Calculus & Physics C.
+
+🔗 Let's Connect
+
+    Email: meishaf.santos@gmail.com
+    Portfolio: itch.io
+
+“Insert Better Message Here”
