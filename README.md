@@ -18,7 +18,7 @@ I am an 11th-grade developer passionate about building autonomous systems and ga
 
 ### 📈 Current Focus
 - 🔭 Working on **[FTC Season 2026-2027 Control Systems](insert link here)**
-- 📚 Currently mastering **AP Calculus & AP Physics C**
+- 📚 Currently learning **AP Calculus & AP Physics C**
 - 💬 Ask me about: **FTC Robotics, Command-Based Programming, or Game Jams**
 
 ---
