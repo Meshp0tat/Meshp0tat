@@ -1,27 +1,16 @@
+<h1 align="center">Hi 👋, I'm Meisha</h1>
+<h3 align="center">A passionate game / robotics developer based in California</h3>
 
-Hi, I'm Meisha! 👋
+- 🔭 I’m currently working on [robotic systems](insert link here)
 
-I'm an 11th-grade student, Robotics Founder, and Software Developer based in Poway, California. I’m passionate about building autonomous systems, competitive robotics, and solving complex algorithmic challenges.
-🛠 Tech Stack
+- 💬 Ask me about **ftc**
 
-    Languages: Java, C++
-    Frameworks & Tools: LibGDX, Android Studio, Git, Pedropathing, FTC SDK, VS Code
-    Focus Areas: Robotics Control Systems, Autonomous Path Planning, Game Development
+- 📫 How to reach me **meishaf.santos@gmail.com**
 
-🤖 Current Projects
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+</p>
 
-    Safety Hazard 31139: Founder & Programming Lead. Architecting autonomous control systems for competitive robotics.
-    Serious Edition Game: Lead Programmer for a project developed during the Juniper Dev Game Jam.
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> </p>
 
-📈 Beyond the Code
-
-    Competitive Debater: Varsity Congressional & Public Forum. "Better Catch Phrase"
-    Grant Writer & Fundraiser: Successfully secured $2,250 in funding for my robotics team.
-    Lifelong Learner: AP Computer Science A (5), AP Computer Science Principles (4), and currently navigating AP Calculus & Physics C.
-
-🔗 Let's Connect
-
-    Email: meishaf.santos@gmail.com
-    Portfolio: itch.io
-
-“Insert Better Message Here”
